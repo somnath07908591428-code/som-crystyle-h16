@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>SOM CRYSTYLE H16 — Friends Forever</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--panel2:#1b1b1b;--gold:#d7b45a;--gold2:#f2d98a;--text:#f7f3e9;--muted:#aaa18d;--line:#302817;--danger:#d66b6b;--shadow:0 14px 40px #0008}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#30230d 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.sidebar{background:#0d0d0d;border-right:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh}.brand{padding:8px 12px 25px}.brand-mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:19px;margin-bottom:12px}.brand h1{font-size:16px;letter-spacing:1.5px;margin:0}.brand p{font-size:11px;color:var(--gold);letter-spacing:2px;margin:6px 0}.nav{display:grid;gap:7px}.nav button{border:0;background:transparent;color:#bdb6a7;text-align:left;padding:13px 14px;border-radius:11px;font-size:14px}.nav button.active,.nav button:hover{background:linear-gradient(90deg,#382b12,#211b10);color:var(--gold2);outline:1px solid #60491c}.side-note{position:absolute;bottom:22px;left:22px;right:22px;color:#777;font-size:11px;line-height:1.6}
+main{padding:28px clamp(16px,4vw,48px);max-width:1500px;width:100%;margin:auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:2.5px;text-transform:uppercase}.topbar h2{margin:6px 0 0;font-size:clamp(23px,3vw,34px)}.top-actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#1b1b1b;color:var(--text);padding:10px 14px;border-radius:10px}.btn.gold{background:linear-gradient(135deg,#f1d98e,#b98b32);border:0;color:#171107;font-weight:800}.btn:hover{filter:brightness(1.12)}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,#191919,#101010);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:var(--shadow)}.stat{grid-column:span 3}.stat small{color:var(--muted)}.stat strong{display:block;font-size:29px;color:var(--gold2);margin-top:8px}.hero{grid-column:span 12;display:flex;justify-content:space-between;align-items:center;gap:20px;background:linear-gradient(110deg,#211a0d,#15130f 60%,#181818);min-height:190px}.hero h3{font-size:clamp(22px,3vw,32px);margin:8px 0}.hero p{color:#c5bda9;max-width:600px;line-height:1.6}.hero-icon{font-size:68px;filter:drop-shadow(0 0 20px #d7b45a55)}.section{grid-column:span 12}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.section-head h3{margin:0;font-size:18px}.muted{color:var(--muted);font-size:13px}.memory-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:13px}.memory{overflow:hidden;padding:0}.memory img,.memory video{width:100%;height:165px;object-fit:cover;background:#080808;display:block}.memory-body{padding:12px}.memory-body h4{margin:0 0 6px;font-size:14px}.memory-body p{color:var(--muted);font-size:12px;margin:0 0 10px;white-space:pre-wrap}.memory-actions{display:flex;gap:7px}.memory-actions button{font-size:11px;padding:6px 8px}.empty{border:1px dashed #55421e;border-radius:14px;padding:35px;text-align:center;color:var(--muted);grid-column:1/-1}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:var(--gold2)}.field input,.field textarea,.field select{width:100%;background:#0b0b0b;border:1px solid #40351f;border-radius:9px;padding:11px;color:var(--text);outline:none}.field textarea{min-height:105px;resize:vertical}.field input:focus,.field textarea:focus{border-color:var(--gold)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}.toolbar input{flex:1;min-width:180px;background:#111;border:1px solid var(--line);border-radius:9px;padding:10px;color:white}.list{display:grid;gap:10px}.list-item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#101010;border:1px solid var(--line);padding:13px;border-radius:12px}.list-item h4{margin:0 0 4px;font-size:14px}.list-item p{margin:0;color:var(--muted);font-size:12px}.pill{font-size:10px;color:var(--gold2);border:1px solid #60491c;padding:5px 8px;border-radius:20px}.hidden{display:none!important}.toast{position:fixed;right:20px;bottom:20px;background:#211a0d;border:1px solid var(--gold);padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);z-index:10}.modal-backdrop{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:18px;z-index:20}.modal{width:min(540px,100%);max-height:90vh;overflow:auto;background:#151515;border:1px solid var(--gold);border-radius:17px;padding:22px}.modal h3{margin-top:0}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.timeline{border-left:1px solid #715522;margin-left:8px;padding-left:20px;display:grid;gap:15px}.timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-26px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--gold)}.timeline-item h4{margin:0 0 5px}.timeline-item p{margin:0;color:var(--muted);font-size:13px;white-space:pre-wrap}
+@media(max-width:850px){.app{grid-template-columns:1fr}.sidebar{height:auto;position:relative;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:5px 5px 12px;display:flex;align-items:center;gap:12px}.brand-mark{margin:0}.nav{display:flex;overflow:auto;padding-bottom:4px}.nav button{white-space:nowrap;padding:10px}.side-note{display:none}main{padding:20px 14px}.stat{grid-column:span 6}.hero-icon{display:none}}
+@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.stat{grid-column:span 6}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.card{padding:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">H16</div><div><h1>SOM CRYSTYLE H16</h1><p>FRIENDS FOREVER</p></div></div>
+  <nav class="nav" id="nav">
+    <button class="active" data-page="home">⌂ &nbsp; Home</button>
+    <button data-page="memories">▧ &nbsp; Memories</button>
+    <button data-page="friends">♙ &nbsp; Friends</button>
+    <button data-page="diary">✎ &nbsp; Memory Diary</button>
+    <button data-page="timeline">◷ &nbsp; Timeline</button>
+    <button data-page="invites">✉ &nbsp; Invitations</button>
+    <button data-page="settings">⚙ &nbsp; Settings & Backup</button>
+  </nav>
+  <div class="side-note">A little place for the moments<br>that mean everything. <span style="color:#d7b45a">♥</span><br><br>Private memory space · This device</div>
+</aside>
+<main>
+  <header class="topbar"><div><div class="eyebrow">Your friendship archive</div><h2 id="pageTitle">Welcome to your memories</h2></div><div class="top-actions"><button class="btn" id="quickAdd">＋ Add memory</button><button class="btn gold" id="backupTop">Backup</button></div></header>
+  <section id="page-home" class="grid">
+    <div class="card hero"><div><div class="eyebrow">Friends forever · Est. today</div><h3>Every moment becomes a memory.</h3><p>Keep your photos, videos, stories and friendship milestones together in one beautiful private space. Add a memory to begin your collection.</p><button class="btn gold" onclick="showPage('memories')">Explore memories</button></div><div class="hero-icon">✦</div></div>
+    <div class="card stat"><small>Total memories</small><strong id="statMem">0</strong></div><div class="card stat"><small>Your friends</small><strong id="statFriends">0</strong></div><div class="card stat"><small>Diary entries</small><strong id="statDiary">0</strong></div><div class="card stat"><small>Invited friends</small><strong id="statInvites">0</strong></div>
+    <div class="card section"><div class="section-head"><h3>Recently added</h3><button class="btn" onclick="showPage('memories')">View all</button></div><div id="recentMem" class="memory-grid"></div></div>
+    <div class="card section"><div class="section-head"><h3>Friendship notes</h3><span class="muted">Little things worth remembering</span></div><div id="recentDiary" class="list"></div></div>
+  </section>
+  <section id="page-memories" class="hidden">
+    <div class="card" style="margin-bottom:16px"><div class="section-head"><h3>Add a memory</h3><span class="pill">PHOTO · VIDEO · MOMENT</span></div>
+      <form id="memoryForm" class="form-grid">
+        <div class="field"><label>Memory title *</label><input id="memTitle" required maxlength="80" placeholder="e.g. Our school picnic"></div>
+        <div class="field"><label>Date</label><input id="memDate" type="date"></div>
+        <div class="field"><label>Who was there?</label><input id="memPeople" placeholder="Names separated by commas"></div>
+        <div class="field"><label>Choose photo or video</label><input id="memFile" type="file" accept="image/*,video/*"></div>
+        <div class="field full"><label>Story / caption</label><textarea id="memCaption" placeholder="Write what made this moment special..."></textarea></div>
+        <div class="field full"><button class="btn gold" type="submit">Save memory</button></div>
+      </form>
+    </div>
+    <div class="toolbar"><input id="memorySearch" placeholder="Search memories by title or friend..."><select id="memoryFilter" class="btn"><option value="all">All memories</option><option value="image">Photos</option><option value="video">Videos</option></select></div>
+    <div id="memoryGrid" class="memory-grid"></div>
+  </section>
+  <section id="page-friends" class="hidden">
+    <div class="card" style="margin-bottom:16px"><div class="section-head"><h3>Add a friend</h3><span class="pill">YOUR CIRCLE</span></div><form id="friendForm" class="form-grid">
+      <div class="field"><label>Friend's name *</label><input id="friendName" required placeholder="Friend name"></div><div class="field"><label>Birthday (optional)</label><input id="friendBirthday" type="date"></div>
+      <div class="field full"><label>About this friend</label><textarea id="friendNote" placeholder="A favourite memory, nickname, or something special..."></textarea></div><div class="field full"><button class="btn gold">Add friend</button></div>
+    </form></div>
+    <div id="friendList" class="list"></div>
+  </section>
+  <section id="page-diary" class="hidden">
+    <div class="card" style="margin-bottom:16px"><div class="section-head"><h3>Write in your memory diary</h3><span class="pill">YOUR STORIES</span></div><form id="diaryForm" class="form-grid">
+      <div class="field"><label>Entry title *</label><input id="diaryTitle" required placeholder="A day to remember"></div><div class="field"><label>Date</label><input id="diaryDate" type="date"></div>
+      <div class="field full"><label>Your story *</label><textarea id="diaryText" required placeholder="Write your story here..."></textarea></div><div class="field full"><button class="btn gold">Save diary entry</button></div>
+    </form></div><div id="diaryList" class="list"></div>
+  </section>
+  <section id="page-timeline" class="hidden"><div class="card"><div class="section-head"><h3>Your friendship timeline</h3><span class="muted">Memories and diary entries by date</span></div><div id="timelineList" class="timeline"></div></div></section>
+  <section id="page-invites" class="hidden">
+    <div class="card" style="margin-bottom:16px"><div class="section-head"><h3>Invite your friends</h3><span class="pill">INVITE ONLY</span></div>
+      <p class="muted">Add an email address to your invitation list. This starter version stores invitations on this device only; it does not send email or grant remote access.</p>
+      <form id="inviteForm" class="form-grid"><div class="field"><label>Friend's name</label><input id="inviteName" placeholder="Friend name"></div><div class="field"><label>Email address *</label><input id="inviteEmail" type="email" required placeholder="friend@example.com"></div><div class="field full"><button class="btn gold">Add to invite list</button></div></form>
+    </div><div id="inviteList" class="list"></div>
+  </section>
+  <section id="page-settings" class="hidden">
+    <div class="card" style="margin-bottom:16px"><h3>Backup & restore</h3><p class="muted">Export your memories, friend list, diary and invitation list as a JSON backup. Media files are kept in this browser's local database and are not included in the JSON export.</p><div class="toolbar"><button class="btn gold" id="exportBtn">Download data backup</button><label class="btn">Import backup <input id="importFile" type="file" accept="application/json" hidden></label></div></div>
+    <div class="card" style="margin-bottom:16px"><h3>Privacy & sharing</h3><p class="muted">Your chosen sharing mode is “invited friends only”. In this offline starter app, all data stays in this browser profile. No one else can access it from another device. Real invite-only sharing requires a secure backend, user accounts, access rules and cloud media storage.</p><div class="pill">LOCAL DEVICE STORAGE</div></div>
+    <div class="card"><h3>About SOM CRYSTYLE H16</h3><p class="muted">Friends Forever · Premium Black & Gold · Responsive web app</p><button class="btn" id="clearBtn">Delete all local app data</button></div>
+  </section>
+</main>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+<div id="modalRoot"></div>
+<script>
+const DB_NAME='som-crystyle-h16-db', STORE='media';
+let db;
+const state={memories:[],friends:[],diary:[],invites:[]};
+const $=id=>document.getElementById(id);
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,8)}
+function today(){return new Date().toISOString().slice(0,10)}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2600)}
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>req.result.createObjectStore(STORE,{keyPath:'id'});req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+function mediaPut(item){return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(item);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
+function mediaGet(id){return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).get(id);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+function mediaDelete(id){return new Promise(resolve=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).delete(id);tx.oncomplete=resolve})}
+async function load(){for(const k of Object.keys(state)){try{state[k]=JSON.parse(localStorage.getItem('sch16_'+k)||'[]')}catch{state[k]=[]}}}
+function persist(k){localStorage.setItem('sch16_'+k,JSON.stringify(state[k]))}
+function showPage(page){document.querySelectorAll('[id^="page-"]').forEach(x=>x.classList.add('hidden'));$('page-'+page).classList.remove('hidden');document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));const titles={home:'Welcome to your memories',memories:'Your memory gallery',friends:'Your friends circle',diary:'Memory diary',timeline:'Friendship timeline',invites:'Invitations',settings:'Settings & backup'};$('pageTitle').textContent=titles[page];renderAll();window.scrollTo({top:0,behavior:'smooth'})}
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-page]');if(b)showPage(b.dataset.page)});
+function memoryCard(m){const src=m.mediaUrl||'';const media=m.type==='video'?`<video src="${src}" controls preload="metadata"></video>`:src?`<img src="${src}" alt="${esc(m.title)}">`:`<div style="height:165px;display:grid;place-items:center;color:#d7b45a;font-size:38px;background:#0a0a0a">✦</div>`;return `<article class="card memory">${media}<div class="memory-body"><h4>${esc(m.title)}</h4><p>${esc(m.date||'No date')} · ${esc(m.people||'')}</p><p>${esc(m.caption||'')}</p><div class="memory-actions"><button class="btn" onclick="editMemory('${m.id}')">Edit</button><button class="btn" onclick="deleteMemory('${m.id}')">Delete</button></div></div></article>`}
+function renderMemories(){const q=($('memorySearch')?.value||'').toLowerCase(),f=$('memoryFilter')?.value||'all';const arr=state.memories.filter(m=>(f==='all'||m.type===f)&&[m.title,m.people,m.caption].join(' ').toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||''));$('memoryGrid').innerHTML=arr.length?arr.map(memoryCard).join(''):'<div class="empty">No memories yet. Add your first photo, video or moment above.</div>'}
+function renderFriends(){$('friendList').innerHTML=state.friends.length?state.friends.map(f=>`<div class="list-item"><div><h4>${esc(f.name)}</h4><p>${f.birthday?'Birthday: '+esc(f.birthday)+' · ':''}${esc(f.note||'')}</p></div><button class="btn" onclick="deleteItem('friends','${f.id}')">Remove</button></div>`).join(''):'<div class="empty">Your friends list is waiting for its first name.</div>'}
+function renderDiary(){$('diaryList').innerHTML=state.diary.length?state.diary.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(d=>`<div class="list-item"><div><h4>${esc(d.title)} <span class="muted">· ${esc(d.date||'')}</span></h4><p>${esc(d.text)}</p></div><button class="btn" onclick="deleteItem('diary','${d.id}')">Delete</button></div>`).join(''):'<div class="empty">Your stories will appear here.</div>'}
+function renderInvites(){$('inviteList').innerHTML=state.invites.length?state.invites.map(i=>`<div class="list-item"><div><h4>${esc(i.name||i.email)}</h4><p>${esc(i.email)}</p></div><span class="pill">LOCAL INVITE LIST</span><button class="btn" onclick="deleteItem('invites','${i.id}')">Remove</button></div>`).join(''):'<div class="empty">No invitations added yet.</div>'}
+function renderTimeline(){const items=[...state.memories.map(x=>({...x,kind:'Memory',body:x.caption})),...state.diary.map(x=>({...x,kind:'Diary',body:x.text}))].sort((a,b)=>(b.date||'').localeCompare(a.date||''));$('timelineList').innerHTML=items.length?items.map(x=>`<div class="timeline-item"><h4>${esc(x.title)} <span class="pill">${x.kind}</span></h4><p>${esc(x.date||'No date')} · ${esc(x.body||'')}</p></div>`).join(''):'<div class="empty">Your timeline will grow as you add memories.</div>'}
+function renderHome(){$('statMem').textContent=state.memories.length;$('statFriends').textContent=state.friends.length;$('statDiary').textContent=state.diary.length;$('statInvites').textContent=state.invites.length;const recent=state.memories.slice().sort((a,b)=>(b.created||0)-(a.created||0)).slice(0,4);$('recentMem').innerHTML=recent.length?recent.map(memoryCard).join(''):'<div class="empty">Your newest memories will show here.</div>';$('recentDiary').innerHTML=state.diary.slice(-3).reverse().map(d=>`<div class="list-item"><div><h4>${esc(d.title)}</h4><p>${esc(d.date||'')} · ${esc(d.text.slice(0,110))}</p></div></div>`).join('')||'<div class="muted">No diary entries yet.</div>'}
+function renderAll(){renderHome();renderMemories();renderFriends();renderDiary();renderInvites();renderTimeline()}
+$('memoryForm').addEventListener('submit',async e=>{e.preventDefault();const file=$('memFile').files[0],id=uid();let type='none',mediaUrl='';if(file){if(!file.type.startsWith('image/')&&!file.type.startsWith('video/'))return toast('Please choose an image or video file.');type=file.type.startsWith('video/')?'video':'image';await mediaPut({id,blob:file,mime:file.type});mediaUrl=URL.createObjectURL(file)}const m={id,title:$('memTitle').value.trim(),date:$('memDate').value||today(),people:$('memPeople').value.trim(),caption:$('memCaption').value.trim(),type,mediaUrl,created:Date.now()};state.memories.push(m);persist('memories');e.target.reset();toast('Memory saved on this device.');renderAll()});
+async function hydrateMedia(){for(const m of state.memories){if(m.type==='image'||m.type==='video'){const rec=await mediaGet(m.id);if(rec?.blob)m.mediaUrl=URL.createObjectURL(rec.blob)}}renderAll()}
+window.deleteMemory=async id=>{if(!confirm('Delete this memory?'))return;state.memories=state.memories.filter(x=>x.id!==id);persist('memories');await mediaDelete(id);renderAll();toast('Memory deleted.')};
+window.editMemory=id=>{const m=state.memories.find(x=>x.id===id);if(!m)return;const title=prompt('Edit memory title:',m.title);if(title===null)return;m.title=title.trim()||m.title;m.caption=prompt('Edit caption:',m.caption)||m.caption;persist('memories');renderAll()};
+$('memorySearch').addEventListener('input',renderMemories);$('memoryFilter').addEventListener('change',renderMemories);
+$('friendForm').addEventListener('submit',e=>{e.preventDefault();state.friends.push({id:uid(),name:$('friendName').value.trim(),birthday:$('friendBirthday').value,note:$('friendNote').value.trim()});persist('friends');e.target.reset();renderAll();toast('Friend added.')});
+$('diaryForm').addEventListener('submit',e=>{e.preventDefault();state.diary.push({id:uid(),title:$('diaryTitle').value.trim(),date:$('diaryDate').value||today(),text:$('diaryText').value.trim()});persist('diary');e.target.reset();renderAll();toast('Diary entry saved.')});
+$('inviteForm').addEventListener('submit',e=>{e.preventDefault();const email=$('inviteEmail').value.trim().toLowerCase();if(state.invites.some(x=>x.email===email))return toast('This email is already listed.');state.invites.push({id:uid(),name:$('inviteName').value.trim(),email});persist('invites');e.target.reset();renderAll();toast('Added to local invitation list.')});
+window.deleteItem=(key,id)=>{if(!confirm('Remove this item?'))return;state[key]=state[key].filter(x=>x.id!==id);persist(key);renderAll()};
+function download(name,content,type='application/json'){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
+$('exportBtn').onclick=()=>{const data={app:'SOM CRYSTYLE H16 FRIENDS FOREVER',version:1,exportedAt:new Date().toISOString(),...state};download('som-crystyle-h16-backup.json',JSON.stringify(data,null,2));toast('Data backup downloaded. Media files are separate.')};
+$('backupTop').onclick=()=>$('exportBtn').click();
+$('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const d=JSON.parse(await file.text());for(const k of Object.keys(state)){if(Array.isArray(d[k])){state[k]=d[k];persist(k)}}renderAll();toast('Backup data imported.')}catch{toast('Invalid backup file.')}e.target.value=''});
+$('clearBtn').onclick=async()=>{if(!confirm('This permanently deletes all SOM CRYSTYLE H16 data stored in this browser. Continue?'))return;Object.keys(state).forEach(k=>{state[k]=[];persist(k)});const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).clear();tx.oncomplete=()=>{renderAll();toast('Local app data cleared.')}};$('quickAdd').onclick=()=>showPage('memories');
+document.addEventListener('DOMContentLoaded',async()=>{try{db=await openDB();await load();$('memDate').value=today();$('diaryDate').value=today();await hydrateMedia();showPage('home')}catch(err){alert('Your browser could not open local storage. Please use an updated Chrome, Edge, Firefox or Safari browser.');console.error(err)}});
+</script>
+</body>
+</html>
